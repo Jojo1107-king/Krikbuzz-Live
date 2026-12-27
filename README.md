@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Krikbuzz Live
 
 Krikbuzz Live is a real-time cricket match centre built with React, Vite, Express, native WebSockets, PostgreSQL, and Gemini AI.
@@ -205,3 +206,7 @@ The production backend must allow the exact Vercel origin through `FRONTEND_URL`
 - Shutdown signals: `SIGTERM` and `SIGINT`
 
 On deployment shutdown, the backend stops the simulator, commentary worker, WebSocket hub, HTTP listener and PostgreSQL pool in order.
+=======
+# Krikbuzz-Live
+Real-time cricket match centre with love scoring, WebSockets, AI commentary, predictions and fan chat
+>>>>>>> be6404b57023313ca28561fb005210cdc163ac3c
