@@ -3,7 +3,7 @@ services:
     name: krikbuzz-live-api
     runtime: node
     rootDir: backend
-    buildCommand: npm ci && npm run build
+    buildCommand: buildCommand: npm ci --include=dev && npm run build
     startCommand: npm run migrate && npm start
     healthCheckPath: /api/health
     envVars:
